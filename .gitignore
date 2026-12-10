@@ -1,0 +1,35 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local environment secrets
+.env
+.env.local
+.env.*.local
+
+# Local ChromaDB persistence folders (if switched from in-memory Client to PersistentClient)
+chroma_db/
+chroma/
+*.sqlite3
+
+# Local model/tool caches
+.cache/
+
+# IDE and OS files
+.vscode/
+.idea/
+.cursor/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Images / screenshots
+*.png

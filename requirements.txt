@@ -1,0 +1,7 @@
+# Core vector database and local embedding dependencies
+chromadb>=1.0.0
+sentence-transformers
+
+# Optional: only needed to enable live IBM Granite generation in enhanced_rag_chatbot.py
+# (Without it, the chatbot still runs locally using retrieved-dish fallback responses.)
+# ibm-watsonx-ai
